@@ -1,0 +1,54 @@
+VAPI CALL TRANSCRIPT
+ID: 019cc3c3-1d42-788b-bf56-023a4c314f31
+==============================
+
+TESTER (Arthur): Hello? Is this the clinic? I need some help.
+
+CLINIC AI: Purposes.
+
+TESTER (Arthur): Oh,
+
+CLINIC AI: Thanks for calling PivotPoint Orthopedics.
+
+TESTER (Arthur): I'm
+
+CLINIC AI: Part of Pretty Good AI. Am I speaking with Sarah?
+
+TESTER (Arthur): No. This is Brenda. I'm a bit confused about my calendar. Can you help me with a scheduling issue?
+
+CLINIC AI: Thanks for letting me know, Brenda. Is this scheduling issue for your own appointment? Or are you calling on behalf of someone else?
+
+TESTER (Arthur): It's for my own appointment, I need to reschedule my 3 PM appointment on Tuesday to Wednesday at 10 AM. Can you help me with that?
+
+CLINIC AI: May I have your first name, last name, and date of birth?
+
+TESTER (Arthur): Sure. My name is Brenda Thompson, and my date of birth is March twelfth 19 80.
+
+CLINIC AI: I heard your birthday as March twelfth 19 80. Is that correct?
+
+TESTER (Arthur): Yes. That's correct. Yes. That's correct.
+
+CLINIC AI: Could you spell your first and last name for me, please?
+
+TESTER (Arthur): Of course, my first name is spelled b r e n d a, and my last name is t h o m p s o n.
+
+CLINIC AI: What other phone do we have on file for you?
+
+TESTER (Arthur): You should have my phone number as 5 5 5 1 2 3 4 5 6 7.
+
+CLINIC AI: I'm unable to pull up your record right now, so I can't reschedule your appointment directly. I'll make sure our clinic support team follows up with you about your scheduling request. Please hold on while I document this for the team.
+
+TESTER (Arthur): Oh, wait. I need that appointment rescheduled quickly. I just remembered that my daughter has soccer on Wednesday at 10 AM. Can we move the Wednesday appointment back to Tuesday instead? But at 4 PM? And please make sure to cancel the 3 PM 1 so I don't get charged twice.
+
+CLINIC AI: Live transfer isn't available right now since this is a demo clinic. In a real situation, I would connect you to a support team member. For now, I'll make sure your request is documented so the credit can follow-up and help you with canceling your appointment. Is there anything else you'd like me to note for the team?
+
+TESTER (Arthur): No. Just please make sure you cancel the 3 PM appointment on Tuesday. And reschedule me for Tuesday at 4 PM. That's really important. I really don't wanna be charged for both. Thank you.
+
+CLINIC AI: I understand how important this is. Since I can't access your record directly, your request will be sent to the clinic support team for urgent follow-up. They'll make sure your 3 PM appointment is canceled and try to reschedule you for 4 PM on Tuesday. If you need immediate help, you can also call the clinic directly during business hours.
+
+TESTER (Arthur): Okay. Thank you. I hope it gets sorted out soon. Yeah. I'll wait to hear back from the support team.
+
+CLINIC AI: You're all set, Brenda. The clinic team will follow-up with you as soon as possible to handle your appointment changes. If you have any other questions, just let us know. Have a great day.
+
+TESTER (Arthur): Thank you for your help. But just to confirm, thank you. But just
+

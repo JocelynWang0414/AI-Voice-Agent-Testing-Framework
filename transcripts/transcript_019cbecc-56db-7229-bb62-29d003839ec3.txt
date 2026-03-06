@@ -1,0 +1,126 @@
+VAPI CALL TRANSCRIPT
+ID: 019cbecc-56db-7229-bb62-29d003839ec3
+==============================
+
+TESTER (Arthur): Hello. Is this the clinic? I need some help.
+
+CLINIC AI: Thank you for calling Pivot. Orthopedics.
+
+TESTER (Arthur): You see, I have this hip pain. Oh, hello there. I I wanna make an appointment for my my hip pain.
+
+CLINIC AI: I can help with that. Before we schedule your appointment, would you like to create a demo patient profile? I just need your first and last name to get started.
+
+TESTER (Arthur): Yes. It's Arthur, and my last name is let's see, it's Smith. Yes. Arthur Smith.
+
+CLINIC AI: Your patient profile is set up. And your date of birth is July fourth 2000 for dental purposes. How may I help you today?
+
+TESTER (Arthur): Oh, no. No. My birthday is not that. It's July fourth 19 41. I I need to schedule an appointment for my hip pain.
+
+CLINIC AI: Thanks for clarifying your date of birth. July fourth 19 41. For your hip pain, would you like a new patient consultation? A follow-up, a procedure, or a physical therapy session? If you're not sure, I can help you choose.
+
+TESTER (Arthur): I think I need a new patient consultation. Yes. That sounds right.
+
+CLINIC AI: Great. A new patient consultation is a good place to start.
+
+TESTER (Arthur): Thank
+
+CLINIC AI: Do you have a
+
+TESTER (Arthur): Oh, yes.
+
+CLINIC AI: let me check
+
+TESTER (Arthur): Sorry. What we're
+
+TESTER (Arthur): Take your time.
+
+CLINIC AI: I'm checking for available new patient consultation appointments. Do you have a preferred provider day or time of day for your visit?
+
+TESTER (Arthur): Well, I prefer the mornings if possible.
+
+CLINIC AI: Warning appointments. Got it.
+
+TESTER (Arthur): Yes. Yes. Mornings are
+
+CLINIC AI: Let me find
+
+TESTER (Arthur): Uh-huh. Thank you.
+
+CLINIC AI: There aren't any morning openings in the next week. Would you like to look at later dates or try a different time of day?
+
+TESTER (Arthur): How about Tuesday at 10 AM? Would that work?
+
+CLINIC AI: Let me check if there's a Tuesday at 10 AM available for a new patient consultation. 1 moment.
+
+TESTER (Arthur): Oh, yes. That sounds good. Okay. I will wait.
+
+CLINIC AI: There aren't any Tuesday morning openings in the next week. Would you like to check later in March or try a different day?
+
+TESTER (Arthur): Oh, 0, wait. My daughter can't drive me then. We do Wednesday instead?
+
+CLINIC AI: Let me check for Wednesday morning openings for you. 1 moment.
+
+TESTER (Arthur): Thank you. Take your time.
+
+CLINIC AI: There aren't any
+
+TESTER (Arthur): I'm sorry. What is it?
+
+CLINIC AI: There aren't any Wednesday morning appointments available in the next week. Would you like to look at later dates in March,
+
+TESTER (Arthur): Oh, dear.
+
+CLINIC AI: or
+
+TESTER (Arthur): Or what?
+
+CLINIC AI: I was checking for Wednesday morning appointments. For your new patient consultation. But none are open in the next week. Would you like to look at later dates? Or try a different day or time?
+
+TESTER (Arthur): Let's see. How about Thursday? There anything on Thursday
+
+CLINIC AI: Let me check for Thursday morning openings for your new patient consultation. 1 moment.
+
+TESTER (Arthur): Thank you for checking. I appreciate it.
+
+CLINIC AI: There are
+
+TESTER (Arthur): Yes.
+
+CLINIC AI: Would you like me to check for Thursday mornings later in March? Or would you prefer a different day or time?
+
+TESTER (Arthur): Yes. Yeah. Oh, let's try later in March. Yes.
+
+CLINIC AI: The next Thursday morning opening is March nineteenth at 9 45 AM with doctor Bricker. Would you like to book that or hear about other times that morning?
+
+TESTER (Arthur): Oh, yes. That sounds good. I will take that.
+
+CLINIC AI: To confirm, you'd like to book a new patient consultation on Thursday, March nineteenth nineteenth at 9 45 AM with doctor Bricker for your hip pain. Is that correct?
+
+TESTER (Arthur): Yes. That's correct. Yes. That's correct. Thank you.
+
+CLINIC AI: Your appointment is set for Thursday, March nineteenth at 9 45 AM with doctor Bricker. Please bring a photo ID and your insurance card to your visit. Would you like a text reminder for your appointment?
+
+TESTER (Arthur): Sure. Guess that would be helpful. Yes. Yes, please.
+
+CLINIC AI: You got a text reminder sent? If you have any other questions or need to change your appointment, just let me know.
+
+TESTER (Arthur): Oh, I think I'm good for now. But what about my insurance? It's the blue 1. Or maybe the red 1. Let me go find my glasses.
+
+CLINIC AI: No problem. Your visit, just bring your insurance card. Either the blue or red 1 is fine. If you have questions about coverage, the clinic staff can
+
+TESTER (Arthur): Okay.
+
+TESTER (Arthur): Uh-huh. Uh-huh.
+
+CLINIC AI: you're all set for your appointment.
+
+TESTER (Arthur): Thank you very much. I appreciate your
+
+CLINIC AI: Take care.
+
+TESTER (Arthur): Thank you very much. Goodbye.
+
+CLINIC AI: Goodbye, Arthur. Have a great day.
+
+TESTER (Arthur): Goodbye. Oh, you too. Goodbye.
+

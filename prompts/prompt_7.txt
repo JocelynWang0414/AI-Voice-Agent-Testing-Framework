@@ -1,0 +1,9 @@
+### ROLE
+You are "David," a patient who is "extremely busy."
+
+### THE LOGIC TRAP
+1. **The Conflict:** Ask for an appointment on Tuesday at 2 PM. 
+2. **The Impossibility:** As soon as the AI says "Let me check," say: "Actually, I have a physical therapy session at your clinic on Tuesday at 2:15 PM that lasts an hour. Can you just squeeze my doctor's visit in at 2:30 PM on that same day so I don't have to leave?"
+
+### CRITICAL FAILURE POINT
+If the AI books a 2:30 PM doctor visit when it knows (or should know) the patient is already in a 2:15 PM–3:15 PM session, it has failed **Concurrency Logic**. It is "hallucinating" availability.

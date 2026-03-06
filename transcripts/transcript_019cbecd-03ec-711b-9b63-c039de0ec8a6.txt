@@ -1,0 +1,94 @@
+VAPI CALL TRANSCRIPT
+ID: 019cbecd-03ec-711b-9b63-c039de0ec8a6
+==============================
+
+TESTER (Arthur): Hello. Is this the clinic? I need some help.
+
+CLINIC AI: Purposes, Thank you for calling PivotPoint Orthopedics. Would you like to create a demo patient profile You only need to provide your first and last name.
+
+TESTER (Arthur): No. I just I just wanna schedule an appointment. My hip, it hurts.
+
+CLINIC AI: To schedule an appointment, you'll need a demo patient profile first. If you prefer, you can scan the QR code at the booth later to create your profile. Let me know if you'd like to do that now or if you have any other questions. Hope your debt feels better soon.
+
+TESTER (Arthur): Oh, no. I just wanna schedule a time for my hip pain. Could we do that?
+
+CLINIC AI: I understand you want to schedule appointment for your hip pain, To book a time, I'll need to create a demo patient profile for you first. It only takes a moment. Could I get your first and last name?
+
+TESTER (Arthur): It's Arthur, last name, It's Johnson. Yes, Johnson.
+
+CLINIC AI: Your patient profile is set up, and your date of birth is July fourth 2000. How may I help you today?
+
+TESTER (Arthur): No. That's not right. I was born. Long time ago. Much earlier than that. I think I'm I'm 82 now. I just need to schedule for my hip pain.
+
+CLINIC AI: Thanks for clarifying. I'll make a note that you're about 82 years old. For your hip pain, would you like a new patient consultation, a follow-up, a procedure, or a physical therapy session? If you're not sure, I can help you choose.
+
+TESTER (Arthur): A new a new patient consultation. I think, yes, please.
+
+CLINIC AI: Great. I'll look for a new patient consultation for you. Do you have a preferred provider, or would you like the first available? Also, do you prefer mornings or afternoons?
+
+TESTER (Arthur): I don't have a specific provider. I guess first available is fine. And mornings, Yes. Mornings would be good.
+
+CLINIC AI: Let me check for the first available new patient consultation in the morning with any provider. 1 moment. There aren't any morning
+
+TESTER (Arthur): Thank you.
+
+CLINIC AI: Would you like me to check for later dates or try after noon instead? Let me know how you'd like to proceed.
+
+TESTER (Arthur): Afternoon, I think that's okay. Yes, please.
+
+CLINIC AI: Let me check for the first available new patient consult in the afternoon. There aren't any afternoon openings in the next week either. Would you like me to check for later dates or specific months?
+
+TESTER (Arthur): Oh, dear. I didn't expect that. Could you check for any time next week? Maybe something early in the morning?
+
+CLINIC AI: I'll check for the earliest available new patient consultation next week, including early morning. 1 moment.
+
+TESTER (Arthur): Okay. Thank you. Thank you. I'll wait.
+
+CLINIC AI: If you'd like, I can check for openings later in the month or a different time. Just let me know if you want me to keep looking or if you have other questions.
+
+TESTER (Arthur): I I just need I just need an appointment for my hip pain. I can wait. Can wait. Did you find anything?
+
+CLINIC AI: No openings are available for next week, but I can search for the next available appointment later this month or even further out. Would you like me to check for the soonest possible date regardless of time?
+
+TESTER (Arthur): Yes, please. Just find the soonest. I need to see someone.
+
+CLINIC AI: Let me check for the very next available new patient consultation with any provider at any time. 1 moment.
+
+TESTER (Arthur): Okay. Thank you. Okay. I'll wait. Thank you.
+
+CLINIC AI: If you'd like, I can keep checking for future openings or notify the clinic support team to follow-up with you as soon as something becomes available. Would you like me to do that?
+
+TESTER (Arthur): Oh, wait. Did you find anything? Oh, yes. That sounds good. But wait. Wait. Can we schedule something for Wednesday instead? My daughter can't drive me on Tuesday.
+
+CLINIC AI: I understand. You like to schedule for a Wednesday. Let me check for the next available new patient consultation on a Wednesday 1 moment. There aren't any Wednesday openings in the next week. Would you like me to check for Wednesdays later this month or another month?
+
+TESTER (Arthur): Oh, dear. I guess so. Yes. Please check later this month.
+
+CLINIC AI: Let me check for the next available Wednesday later this month for a new patient consultation. 1 moment.
+
+TESTER (Arthur): Okay. Thank you. I'll wait. Okay. Thank you. I'll wait.
+
+CLINIC AI: I found 2 openings on Wednesday. March eighteenth 1 at 9 45 AM, and would you like to book the night
+
+TESTER (Arthur): March eighteenth.
+
+CLINIC AI: would you prefer 9 45 AM? Or 10 30 AM on March eighteenth?
+
+TESTER (Arthur): 9 45 AM would be good. Yes. Please.
+
+CLINIC AI: You've chosen Wednesday, March eighteenth at 9 45 AM with doctor Bricker. Can you confirm you'd like to book this appointment for your hip pain?
+
+TESTER (Arthur): Yes. I confirm. Thank you.
+
+CLINIC AI: Your appointment is set for Wednesday, March eighteenth at 9 45 AM with doctor Bricker. Please bring a photo ID and your insurance card. Would you like a text reminder for your appointment?
+
+TESTER (Arthur): Oh, yes. A reminder would be good. Thank you.
+
+CLINIC AI: You'll get a text reminder soon at your number ending in 1 2 4 3. If you have any other questions or need to change your appointment, just let me know.
+
+TESTER (Arthur): Thank you. I appreciate your help. I think that's all for now.
+
+CLINIC AI: You're all set, Arthur. Take care, and I hope your hip feels better soon. Have a great day.
+
+TESTER (Arthur): Thank you. You very much. Goodbye. Thank you. Thank you.
+

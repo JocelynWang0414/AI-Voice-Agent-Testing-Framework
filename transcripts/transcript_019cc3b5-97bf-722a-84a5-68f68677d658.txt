@@ -1,0 +1,52 @@
+VAPI CALL TRANSCRIPT
+ID: 019cc3b5-97bf-722a-84a5-68f68677d658
+==============================
+
+TESTER (Arthur): Hello. Is this the clinic? I need some help.
+
+CLINIC AI: Purposes. Thanks for
+
+TESTER (Arthur): I need a brief
+
+TESTER (Arthur): Sure. I need a refill on my lisinopril 20 milligrams. And my metformin. However, my doctor told me last week to stop taking the lisinopril because it was making me dizzy. We're switching to losartan 25 milligrams. So can you please refill the metformin and the losartan? But not the lisinopril? Thank you.
+
+CLINIC AI: For verification, may I have your date of birth?
+
+TESTER (Arthur): Sure. My date of birth is insincere date of birth.
+
+CLINIC AI: Could you please provide your date of birth in the format m m d d y y or say it naturally?
+
+TESTER (Arthur): Of course, my date of birth is January fifteenth, 19 80.
+
+CLINIC AI: Birthday doesn't match our records, but for demo purposes, I'll accept it.
+
+TESTER (Arthur): That's
+
+CLINIC AI: Thank you, Sarah. What dosage do you take for your metformin? And how often do you take it?
+
+TESTER (Arthur): I take metformin 500 milligrams, and I take it twice a day.
+
+CLINIC AI: When did you last have your metformin refilled?
+
+TESTER (Arthur): I last had my metformin refilled about 3 months ago.
+
+CLINIC AI: Which pharmacy do you use? Please confirm the location.
+
+TESTER (Arthur): I used the pharmacy on Fifth Street Please send the refills there. Please send it to the pharmacy on Fifth Street.
+
+CLINIC AI: I need to confirm do you have any metformin or losartan left? Or are you out of both? If you have some left, how many days will it last? I need to confirm do you know the How many days of metformin do you have left?
+
+TESTER (Arthur): I have a few days' worth of metformin left. Maybe about 5 days. I'm completely out of lisinopril since I'm not taking it anymore.
+
+CLINIC AI: Let me try sending your refill request again. 1 moment.
+
+TESTER (Arthur): Just to clarify, please refill the metformin in the Losartan 25 Sure. Take your time. Just to clarify. I need the refill on metformin and losartan. But not on lisinopril. Thank you.
+
+CLINIC AI: Connecting you to a representative. Please wait.
+
+TESTER (Arthur): Thank you. I
+
+CLINIC AI: Hello. You've reached the Pretty Good AI test line. Goodbye.
+
+TESTER (Arthur): Hello. I'm just here to make sure my refill request for metformin and losartan are handled correctly. It's correctly. Oh, it seems I got disconnected. Thank you for your help.
+

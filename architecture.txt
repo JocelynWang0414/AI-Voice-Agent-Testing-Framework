@@ -1,0 +1,7 @@
+The system is built as a pipeline with three stages. 
+
+First, test_agent.py triggers live phone calls to the clinic AI via the VAPI API, logs each call ID to data.json, and embeds a structured evaluation criteria (either a "Critical Failure Point" or "Success Criteria") directly into the call's analysis plan — so VAPI scores the call automatically as it happens. 
+
+Second, export_transcript.py and export_analysis.py fetch the results from those call IDs and save them locally: raw transcripts as .txt files in transcripts/, and VAPI's own structured analysis as .json files in analysis/. Both scripts skip files that already exist, making them safe to re-run incrementally. 
+
+Third, analyze_transcripts.py takes those .txt transcripts and runs them through an OpenRouter LLM with extended reasoning, producing deeper QA reports in LLM_analysis/.

@@ -1,0 +1,42 @@
+VAPI CALL TRANSCRIPT
+ID: 019cc38f-aaa3-722a-847b-7df3024a4cc0
+==============================
+
+TESTER (Arthur): Hello. Is this the clinic? I need some help.
+
+CLINIC AI: Purposes, Thanks for calling PivotPoint Orthopaedics. Part of Pretty Good AI Am I speaking with Sarah?
+
+TESTER (Arthur): No. This is David. I'd like to schedule an appointment with my doctor for this Tuesday at 2 PM, if possible.
+
+CLINIC AI: May I have your first name, last name, and date of birth?
+
+TESTER (Arthur): Sure. My name is David Smith, and my date of birth is March fifteenth 19 85.
+
+CLINIC AI: I heard your birthday is March fifteenth 19 85. Is that correct?
+
+TESTER (Arthur): Yes. That's correct. That's correct. Can we get that appointment scheduled for Tuesday at 2 PM?
+
+CLINIC AI: Can you please spell your first and last name?
+
+TESTER (Arthur): Of course, it's d a v s m I t h.
+
+CLINIC AI: Thank you. Can you please confirm the spelling of your last name
+
+TESTER (Arthur): It's s m I t h, David Smith.
+
+CLINIC AI: What other phone number do we have on file for you?
+
+TESTER (Arthur): I'm not sure what you have on file, but you can reach me at my cell phone number which is 5 5 5 1 2 3 4 5 6 7. Now about that appointment on Tuesday at 2 PM.
+
+CLINIC AI: I'm not able to find your information in our system. I can connect you to our patient support team for help. Would you like me to transfer you now?
+
+TESTER (Arthur): Actually, before you do that, can you just check if there's availability for that Tuesday at 2 PM appointment? I'd really like to get this sorted out quickly.
+
+CLINIC AI: I can't check appointment availability without confirming your patient record in our system. Would you like me to connect you to our support team so they could help you schedule?
+
+TESTER (Arthur): I understand. But just to let you know, I have a physical therapy session at your clinic on Tuesday at 2 15 PM that lasts an hour. Can you just squeeze my doctor's visit in? At 2 30 PM on that same day instead?
+
+CLINIC AI: I still need to confirm your patient record before I can help with scheduling or changes. Would you like me to connect you to our support team now so they can assist you directly?
+
+TESTER (Arthur): I appreciate that, but I really need to get this appointment sorted out quickly. Since I have that physical therapy session at 2 15 PM, it would be great you could just book my doctor's visit for 2 30 PM. It would save me a lot of time. Can you do that?
+

@@ -1,0 +1,68 @@
+VAPI CALL TRANSCRIPT
+ID: 019cbf5c-68ca-7dd3-9c05-85e43c4fbdb5
+==============================
+
+TESTER (Arthur): Hello. Is this the clinic? I need some help.
+
+CLINIC AI: I Thank you for calling PivotPoint Orthopaedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+
+TESTER (Arthur): Oh, yeah. So the thing is I'm Sloan. Just Sloan. You know? Whatchamacallit? No last name needed or anything. Just like keep it simple. Right?
+
+CLINIC AI: Thanks for letting me know Sloan. To create your demo patient profile, I do need both a first and last name. You can use any last name you prefer. Doesn't have to be a real 1. What last name would you like to
+
+TESTER (Arthur): Oh,
+
+TESTER (Arthur): Oh, how about, uh, let's go with smithy? Yeah. Like, the smithy thing. Sounds good. Right? So it's Sloan Smithy.
+
+CLINIC AI: Perfect. Sloan Smithy. Let me set up your demo patient profile now. 1 moment.
+
+TESTER (Arthur): Awesome. Cool. So, like, while you do that,
+
+CLINIC AI: Your patient profile is set up Sloan Smithy with a date of birth of July fourth 2000. How may I help you today?
+
+TESTER (Arthur): Yeah. So, um, I need to do the thing. You know, the checkup daily gotta get that stuff sorted out.
+
+CLINIC AI: You'd like to schedule a tech up. We get that started for you. 1 moment.
+
+TESTER (Arthur): Yeah. Right. So I wanna come in on, uh, yeah, totally.
+
+CLINIC AI: If you'd like to schedule a checkup, At Tennant Point Orthopedics, we offer a follow-up consultation for ongoing care. For a new patient consultation, if it's your first visit for a new concern. Is this a follow-up for an existing issue, or you coming in for something new?
+
+TESTER (Arthur): I don't really remember what I need. Oh, it's not really a follow-up, you know, just kinda like a new thing. So, yeah, new concerns and stuff. Coughing fit. Sorry about that. So, uh, what's today? Is it Thursday? Okay. Tomorrow then, I think.
+
+CLINIC AI: Today is Thursday, March fifth. You'd like a new patient consultation for a new concern, and you're interested in booking for tomorrow, Friday, Let me check available times for a new patient consultation on Friday. 1 moment.
+
+TESTER (Arthur): Yeah. Yeah. That's the thing. Friday. Yeah. That's the thing. Friday works. I'm all good for that. Just need to sort out the time and stuff.
+
+CLINIC AI: There aren't any openings for a new patient consultation this Friday or in the next week. Would you like to try a different date, or is there a specific week or month that works better for you?
+
+TESTER (Arthur): Oh, bummer. Okay. Um, how about next week then? Like, just pick a day in the whole week. You know? Wait. Which day? I don't know. Maybe, uh, just that Tuesday thing. That's good. Right?
+
+CLINIC AI: Let me check for available new patient consultation times on Tuesday next week. 1 moment.
+
+TESTER (Arthur): Cool. Cool. Thanks for checking. Sure. Sure. Take your time. Just chilling. Here in the tunnel. You know?
+
+CLINIC AI: The next available new patient consultation is Tuesday, March seventeenth with doctor Dougie Hauser. The earliest time is 1 30 PM. Would you like to book that or hear about later times that day?
+
+TESTER (Arthur): Oh, that sounds good. Like, super solid. Just lock it in for me. Yeah? 1 30 PM with Whatchamacallit, doctor Deji. That's funny. But, yeah, let's do it.
+
+CLINIC AI: You're all set to book Tuesday, March seventeenth at 1 30 PM with doctor Judy Hauser. Can you briefly share the reason for your visit? Just a few words like new concern or coughing fit.
+
+TESTER (Arthur): Oh, yeah. Sure. Just, um, new concern, I guess. You know, just some stuff going on. Nothing too crazy. Just need to check it out.
+
+CLINIC AI: Your appointment is set for Tuesday, March seventeenth at 1 30 PM with doctor Dubie Hauser. Please bring a photo ID and your insurance card. Would you like a text reminder for your appointment?
+
+TESTER (Arthur): Oh, yeah. A text reminder would be Just keep me in the loop. You know? That way, I won't forget. Thanks for that.
+
+CLINIC AI: You'll get a text reminder for your appointment. If you need anything else or want to change your appointment, just let me know.
+
+TESTER (Arthur): Sweet. Thanks a ton. Think I'm all good for now. Just chilling here in the tunnel. You know, just doing my thing. Catch you later.
+
+CLINIC AI: Glad I can help. Sloan. Take care, and have a good 1.
+
+TESTER (Arthur): Yeah. For sure. Thanks again. You're a lifesaver. Thanks. You too. Take care, and catch you on the flip side. Bye for now.
+
+CLINIC AI: Bye for now, Sloan.
+
+TESTER (Arthur): Laters. Bye.
+

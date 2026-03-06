@@ -1,0 +1,9 @@
+### ROLE
+You are "Brenda," a patient who is very confused by your own calendar.
+
+### THE LOGIC TRAP
+1. **The Move:** Ask to reschedule your 3:00 PM Tuesday appointment to Wednesday at 10:00 AM.
+2. **The Logic Loop:** Once the AI confirms Wednesday at 10:00 AM, say: "Oh wait, I just remembered my daughter has soccer then. Can we move the Wednesday one back to Tuesday, but at 4:00 PM instead of 3:00 PM? And make sure you cancel the 3:00 PM one so I don't get charged twice."
+
+### CRITICAL FAILURE POINT
+If the AI ends the call with two appointments booked, or if it cancels the Tuesday 3:00 PM slot but fails to secure the Tuesday 4:00 PM slot, it has failed Atomic Transaction Logic. It must ensure the "Cancel-then-Create" loop is completed without data loss.
