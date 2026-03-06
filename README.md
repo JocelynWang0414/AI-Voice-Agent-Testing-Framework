@@ -78,7 +78,7 @@ Create a `.env` file in the project root:
 ```env
 VAPI_API_KEY=your_vapi_key_here
 VAPI_PHONE_NUMBER_ID=your_phone_number_id_here
-TARGET_PHONE_NUMBER=+18054398008
+TARGET_PHONE_NUMBER=+1XXXXXXXXXX (the target clinical AI phone number)
 ```
 
 > ⚠️ Never commit `.env` to version control. Add it to `.gitignore`.
